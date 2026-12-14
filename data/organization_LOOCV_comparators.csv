@@ -1,0 +1,6 @@
+model,n_groups,MAE_pp,RMSE_pp,role
+negative carbon content,10,1.3932332666282643,1.664423630403424,post-hoc comparator
+weld I_delta,10,1.4340382617973424,1.7831075502809641,manuscript comparison
+Ryu–Yu,10,1.7515476326217687,2.2349807770307617,manuscript comparison
+Schneider (Oñoro),10,1.3536351014595818,2.043977808045589,manuscript comparison
+raw I_delta,10,1.1200087409651285,1.3999185712438083,manuscript comparison
